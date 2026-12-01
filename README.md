@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillEdwards42/isone-resource-adequacy/blob/main/net_icr_2027_28.ipynb)
 
+**Video walkthrough (10 min):** [Rebuilding ISO New England's Net ICR from Public Data (YouTube)](https://youtu.be/804OmeIWIvY) — a narrated slide-by-slide walkthrough of the data, assumptions, Monte Carlo simulation, and rMRI accreditation results.
+
 ISO New England's Net Installed Capacity Requirement (Net ICR) is the capacity New England needs to hold loss-of-load expectation (LOLE) to **0.1 days a year**. For the 2027–28 third annual reconfiguration auction (ARA 3), ISO-NE's published Net ICR is **29,670 MW**, calculated in GE MARS using unit-level data that is not public.
 
 This repository (`net_icr_2027_28.ipynb`) is one Python Monte Carlo notebook with two goals:
